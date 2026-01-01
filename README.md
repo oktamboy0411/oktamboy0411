@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Qulsoatov O'ktam</h1>
-<h3 align="center">I'm a react frontend developer from Uzbekistan</h3>
+<h3 align="center">I'm a web developer from Uzbekistan</h3>
 
 <a href="#"><img src="./svgfile.svg"></a>
 
