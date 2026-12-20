@@ -1,7 +1,7 @@
 // Ommaga ko‘rsatmoqchi bo‘lgan email manzilingizni kiriting.
 
 export const locationLabel = "O‘zbekiston";
-export const noticeLabel = "🟢 Ish takliflariga ochiqman";
+export const noticeLabel = "Ish takliflariga ochiqman";
 
 export const contacts = [
   {

@@ -67,7 +67,13 @@ export function Contact() {
           </svg>
           {locationLabel}
         </span>
-        <span className="text-green-400">{noticeLabel}</span>
+        <span className="flex items-center gap-2 text-green-400">
+          <span
+            aria-hidden="true"
+            className="size-2 rounded-full bg-green-400 ring-4 ring-green-400/10 motion-safe:animate-pulse"
+          />
+          {noticeLabel}
+        </span>
       </div>
       <p role="status" className="mt-3 text-sm wrap-anywhere text-neutral-300">{copyMessage}</p>
     </section>
