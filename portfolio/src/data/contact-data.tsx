@@ -1,9 +1,9 @@
 // Ommaga ko‘rsatmoqchi bo‘lgan email manzilingizni kiriting.
 
 export const locationLabel = "O‘zbekiston";
+export const noticeLabel = "🟢 Ish takliflariga ochiqman";
 
 export const contacts = [
-  
   {
     name: "Telegram",
     address: "@OkTaM_bOy_0411",
@@ -22,4 +22,4 @@ export const contacts = [
     href: "https://www.instagram.com/_oktam_qulsoatov_coder_0411_/",
     icon: <><rect x="2" y="2" width="20" height="20" rx="6" /><circle cx="12" cy="12" r="4.5" /><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none" /></>,
   },
-].filter((contact) => contact.address);
+]

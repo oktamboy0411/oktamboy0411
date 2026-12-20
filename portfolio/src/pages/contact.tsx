@@ -1,15 +1,15 @@
 import { useState } from "react";
-import { contacts, locationLabel } from "../data/contact-data";
+import { contacts, locationLabel, noticeLabel } from "../data/contact-data";
 
 export function Contact() {
-  const [notice, setNotice] = useState("🟢 Ish takliflariga ochiqman");
+  const [copyMessage, setCopyMessage] = useState("");
 
   async function copyAddress(name: string, address: string) {
     try {
       await navigator.clipboard.writeText(address);
-      setNotice(`${name} manzili nusxalandi.`);
+      setCopyMessage(`${name} manzili nusxalandi.`);
     } catch {
-      setNotice(`Manzilni qo‘lda nusxalang: ${address}`);
+      setCopyMessage(`Manzilni qo‘lda nusxalang: ${address}`);
     }
   }
 
@@ -67,8 +67,9 @@ export function Contact() {
           </svg>
           {locationLabel}
         </span>
-        <span role="status" className="wrap-anywhere text-green-400">{notice}</span>
+        <span className="text-green-400">{noticeLabel}</span>
       </div>
+      <p role="status" className="mt-3 text-sm wrap-anywhere text-neutral-300">{copyMessage}</p>
     </section>
   );
 }
