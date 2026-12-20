@@ -1,5 +1,6 @@
 export { Home } from './home'
 export { About } from './about'
 export { Projects } from './projects'
+export { ProjectDetails } from './project-details'
 export { Contact } from './contact'
 export { NotFound } from './not-found'

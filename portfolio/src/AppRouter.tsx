@@ -1,5 +1,5 @@
 import { Routes, Route } from "react-router";
-import { Home, About, Projects, Contact, NotFound } from "./pages";
+import { Home, About, Projects, ProjectDetails, Contact, NotFound } from "./pages";
 import { MainLayout } from "./layouts";
 
 function AppRouter() {
@@ -9,6 +9,7 @@ function AppRouter() {
         <Route index element={<Home />} />
         <Route path="about" element={<About />} />
         <Route path="projects" element={<Projects />} />
+        <Route path="projects/:id" element={<ProjectDetails />} />
         <Route path="contact" element={<Contact />} />
         <Route path="*" element={<NotFound />} />
       </Route>
