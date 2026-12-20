@@ -1,4 +1,4 @@
-<div style="background-color: black;">
+
 <h1 align="center"><img src="./readme/intro.svg" alt="Welcome to my portfolio!" /></h1>
 
 <p align="center">
@@ -23,5 +23,5 @@
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="Instagram"  />
   </a>
 </div>
-</div>
+
 
