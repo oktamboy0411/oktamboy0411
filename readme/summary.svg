@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="34" viewBox="0 0 448 34">
+  <title>Explore my projects and the tools I use.</title>
+  <style>
+    @keyframes type { from { width: 0; } to { width: 440px; } }
+    @media (prefers-reduced-motion: no-preference) {
+      #reveal { animation: type 2000ms steps(40) 1.25s both; }
+    }
+  </style>
+  <clipPath id="line"><rect id="reveal" width="440" height="34"/></clipPath>
+  <text clip-path="url(#line)" y="22" font-family="monospace" font-size="18" font-weight="bold" fill="#64748b" textLength="440" lengthAdjust="spacingAndGlyphs">Explore my projects and the tools I use.</text>
+</svg>

@@ -1,18 +1,18 @@
-<h1 align="center">Portfoliomga xush kelibsiz!</h1>
+<h1 align="center"><img src="./readme/intro.svg" alt="Welcome to my portfolio!" /></h1>
 
 <p align="center">
-  Qanday loyihalar ustida ishlaganim va ularda qaysi texnologiyalardan foydalanganim bilan tanishing.
+  <img src="./readme/summary.svg" alt="Explore my projects and the tools I use." />
 </p>
 
 <p align="center">
-  <a href="https://oktamboy0411.vercel.app/"><strong>Portfolioni ko‘rish ↗</strong></a>
+  <a href="https://oktamboy0411.vercel.app/"><img src="./readme/portfolio.svg" alt="View my portfolio ↗" /></a>
 </p>
 
 <p align="center">
-  <img src="./svgfile.svg" alt="GitHub faollik jadvalidagi kataklarni yeb borayotgan ilon animatsiyasi" />
+  <img src="./svgfile.svg" alt="Snake animation on my GitHub contribution graph" />
 </p>
 
-<h3 align="center">Men bilan bog‘lanish</h3>
+<h3 align="center"><img src="./readme/connect.svg" alt="Connect with me" /></h3>
 
 <div align="center">
   <a href="https://t.me/OkTaM_bOy_0411">

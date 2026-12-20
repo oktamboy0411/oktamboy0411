@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="46" viewBox="0 0 448 46">
+  <title>Welcome to my portfolio!</title>
+  <style>
+    @keyframes type { from { width: 0; } to { width: 440px; } }
+    @media (prefers-reduced-motion: no-preference) {
+      #reveal { animation: type 1200ms steps(24) 0s both; }
+    }
+  </style>
+  <clipPath id="line"><rect id="reveal" width="440" height="46"/></clipPath>
+  <text clip-path="url(#line)" y="34" font-family="monospace" font-size="30" font-weight="bold" fill="#16a34a" textLength="440" lengthAdjust="spacingAndGlyphs">Welcome to my portfolio!</text>
+</svg>

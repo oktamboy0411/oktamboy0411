@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="201" height="37" viewBox="0 0 201 37">
+  <title>Connect with me</title>
+  <style>
+    @keyframes type { from { width: 0; } to { width: 193px; } }
+    @media (prefers-reduced-motion: no-preference) {
+      #reveal { animation: type 750ms steps(15) 4.3s both; }
+    }
+  </style>
+  <clipPath id="line"><rect id="reveal" width="193" height="37"/></clipPath>
+  <text clip-path="url(#line)" y="25" font-family="monospace" font-size="21" font-weight="bold" fill="#16a34a" textLength="193" lengthAdjust="spacingAndGlyphs">Connect with me</text>
+</svg>
