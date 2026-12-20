@@ -1,7 +1,28 @@
 import { useState } from "react";
+import { Link } from "react-router";
 import type { projectsData } from "../data/projects-data";
 
 type Props = { project: (typeof projectsData)[number] };
+
+export function ProjectCard({ project, heading: Heading = "h2" }: Props & { heading?: "h2" | "h3" }) {
+  return (
+    <article className="grid items-center gap-6 border-t border-neutral-800 py-9 md:grid-cols-2 md:gap-10">
+      <ProjectCover project={project} />
+      <div className="min-w-0 space-y-4 wrap-anywhere">
+        <ProjectMeta project={project} />
+        <Heading className="text-3xl font-semibold tracking-tight">{project.title}</Heading>
+        <p className="line-clamp-3 leading-7 text-neutral-400">{project.description}</p>
+        <Technologies project={project} />
+        <Link
+          to={`/projects/${project.id}`}
+          className="inline-block rounded-xl bg-green-500 px-5 py-3 text-sm font-medium text-black transition-colors hover:bg-green-400"
+        >
+          Batafsil <span className="sr-only">{project.title}</span> →
+        </Link>
+      </div>
+    </article>
+  );
+}
 
 const statuses = {
   completed: "Yakunlangan",
