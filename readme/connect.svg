@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="65" viewBox="0 0 760 65">
+<svg xmlns="http://www.w3.org/2000/svg" width="201" height="37" viewBox="0 0 201 37">
   <title>Connect with me</title>
   <style>
     @keyframes type { from { width: 0; } to { width: 193px; } }
@@ -6,9 +6,6 @@
       #reveal { animation: type 750ms steps(15) 4.3s both; }
     }
   </style>
-  <rect width="100%" height="100%" fill="#000"/>
-  <g transform="translate(283.5 19)">
-    <clipPath id="line"><rect id="reveal" width="193" height="37"/></clipPath>
-    <text clip-path="url(#line)" y="25" font-family="monospace" font-size="21" font-weight="bold" fill="#4ade80" textLength="193" lengthAdjust="spacingAndGlyphs">Connect with me</text>
-  </g>
+  <clipPath id="line"><rect id="reveal" width="193" height="37"/></clipPath>
+  <text clip-path="url(#line)" y="25" font-family="monospace" font-size="21" font-weight="bold" fill="#16a34a" textLength="193" lengthAdjust="spacingAndGlyphs">Connect with me</text>
 </svg>

@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="380" height="78" viewBox="0 0 380 78">
-  <rect width="100%" height="100%" fill="#000"/>
-  <linearGradient id="ig" x2="0.6" y2="1"><stop stop-color="#6738ce"/><stop offset=".55" stop-color="#e42f75"/><stop offset="1" stop-color="#ffab38"/></linearGradient>
-  <g transform="translate(36 28)"><rect x="-18" y="-18" width="36" height="36" rx="10" fill="url(#ig)"/><g fill="none" stroke="white" stroke-width="2.5"><rect x="-12" y="-12" width="24" height="24" rx="7"/><circle r="5.7"/></g><circle cx="7" cy="-7" r="1.6" fill="white"/></g>
-</svg>
