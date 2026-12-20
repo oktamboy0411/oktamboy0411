@@ -8,6 +8,10 @@
   <a href="https://oktamboy0411.vercel.app/"><strong>Portfolioni ko‘rish ↗</strong></a>
 </p>
 
+<p align="center">
+  <img src="./svgfile.svg" alt="GitHub faollik jadvalidagi kataklarni yeb borayotgan ilon animatsiyasi" />
+</p>
+
 <h3 align="center">Men bilan bog‘lanish</h3>
 
 <div align="center">
