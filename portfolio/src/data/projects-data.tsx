@@ -23,5 +23,17 @@ export const projectsData: ProjectsData[] = [
         status: "completed",
         year: 2023,
         featured: true
+    },
+    {
+        id: 1,
+        title: "Portfolio Website",
+        description: "A personal portfolio website to showcase my projects and skills.",
+        imageUrl: "/images/portfolio.png",
+        technologies: ["React", "TypeScript", "Tailwind CSS"],
+        githubUrl: "https://github.com/yourusername/portfolio",
+        liveDemoUrl: "https://yourusername.github.io/portfolio",
+        status: "completed",
+        year: 2023,
+        featured: true
     }
 ] 
