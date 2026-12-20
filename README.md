@@ -1,4 +1,4 @@
-<div bg="black">
+<div style="background-color: black;">
 <h1 align="center"><img src="./readme/intro.svg" alt="Welcome to my portfolio!" /></h1>
 
 <p align="center">
@@ -24,3 +24,4 @@
   </a>
 </div>
 </div>
+
