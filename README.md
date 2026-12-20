@@ -17,10 +17,13 @@
 
 <div align="center">
   <a href="https://t.me/OkTaM_bOy_0411">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg" width="52" height="40" alt="Telegram"  />
+    <img src="./readme/telegram.svg" width="52" height="40" alt="Telegram" />
   </a>
   <a href="https://www.instagram.com/_oktam_qulsoatov_coder_0411_/">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="Instagram"  />
+    <img src="./readme/instagram.svg" width="52" height="40" alt="Instagram" />
+  </a>
+  <a href="https://www.youtube.com/@pro_noir/featured">
+    <img src="./readme/youtube.svg" width="52" height="40" alt="YouTube" />
   </a>
 </div>
 
