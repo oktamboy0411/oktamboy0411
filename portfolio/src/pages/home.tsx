@@ -38,7 +38,7 @@ export function Home() {
           <img
             src={homePageImage}
             alt="O‘ktam Qulsoatov"
-            className="size-full origin-top -translate-y-[6.5%] scale-[2.4] object-cover object-[30%_top]"
+            className="size-full origin-top translate-y-[-6.5%] scale-[2.4] object-cover object-[30%_top]"
           />
         </div>
       </section>
