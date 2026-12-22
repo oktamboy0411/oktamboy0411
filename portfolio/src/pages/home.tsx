@@ -15,14 +15,14 @@ function Portrait() {
   return (
     <div className="relative row-start-1 aspect-square w-52 justify-self-center md:col-start-2 md:w-full">
       <svg aria-hidden="true" viewBox="0 0 320 320" className="absolute inset-0 size-full text-green-400">
-        {Array.from({ length: 24 }, (_, i) => (
-          <ellipse key={i} cx="160" cy="160" rx="155" ry="113"
-            transform={`rotate(${i * 7.5} 160 160)`}
+        {Array.from({ length: 12 }, (_, i) => (
+          <ellipse key={i} cx="160" cy="160" rx="155" ry="144"
+            transform={`rotate(${i * 15} 160 160)`}
             fill="none" stroke="currentColor" strokeOpacity=".35" strokeWidth=".8" />
         ))}
-        <circle cx="268" cy="68" r="5" fill="currentColor" />
+        <circle cx="274" cy="63" r="4" fill="currentColor" />
       </svg>
-      <div className="absolute inset-[15%] overflow-hidden rounded-full">
+      <div className="absolute inset-[5%] overflow-hidden rounded-full">
         <img
           src={homePageImage}
           alt="O‘ktam Qulsoatov"

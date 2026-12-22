@@ -61,7 +61,8 @@ export function About() {
         <img
           src={aboutImage}
           alt="O‘ktam Qulsoatov sun’iy intellekt xakatonida"
-          className="row-start-1 aspect-[4/5] w-52 justify-self-center rounded-3xl object-cover object-[center_35%] md:col-start-2 md:w-full"
+          className="row-start-1 aspect-[4/5] w-52 justify-self-center rounded-3xl object-cover object-[center_35%]
+            ring-2 ring-green-400/60 ring-offset-4 ring-offset-neutral-950 md:col-start-2 md:w-full"
         />
       </header>
 
