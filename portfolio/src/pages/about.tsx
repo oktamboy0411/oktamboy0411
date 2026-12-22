@@ -58,12 +58,14 @@ export function About() {
           </div>
         </div>
 
-        <img
-          src={aboutImage}
-          alt="O‘ktam Qulsoatov sun’iy intellekt xakatonida"
-          className="row-start-1 aspect-[4/5] w-52 justify-self-center rounded-3xl object-cover object-[center_35%]
-            ring-2 ring-green-400/60 ring-offset-4 ring-offset-neutral-950 md:col-start-2 md:w-full"
-        />
+        <div className="row-start-1 aspect-[4/5] w-52 justify-self-center overflow-hidden rounded-3xl
+          ring-2 ring-green-400/60 ring-offset-4 ring-offset-neutral-950 md:col-start-2 md:w-full">
+          <img
+            src={aboutImage}
+            alt="O‘ktam Qulsoatov sun’iy intellekt xakatonida"
+            className="size-full -translate-x-[6%] scale-[1.16] object-cover object-[center_17%]"
+          />
+        </div>
       </header>
 
       <section className="mt-14 border-t border-neutral-800 py-10">
