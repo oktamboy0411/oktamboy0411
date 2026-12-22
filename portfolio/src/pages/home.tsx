@@ -3,9 +3,7 @@ import { Link } from "react-router";
 import { ProjectCard } from "../components/project-info";
 import { projectsData } from "../data/projects-data";
 
-const photo = import.meta.glob<string>("../assets/about.jpg", {
-  eager: true, query: "?url", import: "default",
-})["../assets/about.jpg"];
+import { homePageImage } from "../assets";
 
 const featured = projectsData
   .filter((project, index) =>
@@ -15,7 +13,7 @@ const featured = projectsData
 
 function Portrait() {
   return (
-    <div className="relative row-start-1 grid size-28 place-items-center md:col-start-2 md:size-full md:aspect-square md:h-auto">
+    <div className="relative row-start-1 aspect-square w-52 justify-self-center md:col-start-2 md:w-full">
       <svg aria-hidden="true" viewBox="0 0 320 320" className="absolute inset-0 size-full text-green-400">
         {Array.from({ length: 24 }, (_, i) => (
           <ellipse key={i} cx="160" cy="160" rx="155" ry="113"
@@ -24,13 +22,13 @@ function Portrait() {
         ))}
         <circle cx="268" cy="68" r="5" fill="currentColor" />
       </svg>
-      {photo ? (
-        <img src={photo} alt="O‘ktam Qulsoatov" className="size-[70%] rounded-full object-cover" />
-      ) : (
-        <span aria-hidden="true" className="grid size-[70%] place-items-center rounded-full bg-linear-to-br from-green-950 to-neutral-950 text-3xl font-bold tracking-tighter text-green-400 md:text-6xl lg:text-7xl">
-          O‘Q
-        </span>
-      )}
+      <div className="absolute inset-[15%] overflow-hidden rounded-full">
+        <img
+          src={homePageImage}
+          alt="O‘ktam Qulsoatov"
+          className="size-full origin-top scale-150 object-cover object-[30%_top]"
+        />
+      </div>
     </div>
   );
 }

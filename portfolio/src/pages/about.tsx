@@ -1,10 +1,10 @@
 import { Link } from "react-router";
+import { aboutImage } from "../assets";
 
 const files = import.meta.glob<string>(
-  ["../assets/about.jpg", "../assets/oktam-cv.pdf"],
+  "../assets/oktam-cv.pdf",
   { eager: true, query: "?url", import: "default" },
 );
-const photo = files["../assets/about.jpg"];
 const cv = files["../assets/oktam-cv.pdf"];
 
 export function About() {
@@ -58,23 +58,11 @@ export function About() {
           </div>
         </div>
 
-        {photo ? (
-          <img
-            src={photo}
-            alt="O‘ktam Qulsoatov"
-            className="row-start-1 aspect-square w-36 rounded-3xl object-cover md:col-start-2 md:w-full"
-          />
-        ) : (
-          <div
-            aria-hidden="true"
-            className="relative row-start-1 grid aspect-square w-32 place-items-center overflow-hidden
-              rounded-3xl border border-green-400/20 bg-linear-to-br from-green-950 to-neutral-950
-              text-5xl font-bold tracking-tighter text-green-400 md:col-start-2 md:w-full md:text-8xl"
-          >
-            <span className="absolute size-4/5 rounded-full border border-green-400/15" />
-            O‘Q
-          </div>
-        )}
+        <img
+          src={aboutImage}
+          alt="O‘ktam Qulsoatov sun’iy intellekt xakatonida"
+          className="row-start-1 aspect-[4/5] w-52 justify-self-center rounded-3xl object-cover object-[center_35%] md:col-start-2 md:w-full"
+        />
       </header>
 
       <section className="mt-14 border-t border-neutral-800 py-10">
