@@ -11,32 +11,10 @@ const featured = projectsData
   )
   .slice(0, 3);
 
-function Portrait() {
-  return (
-    <div className="relative row-start-1 aspect-square w-52 justify-self-center md:col-start-2 md:w-full">
-      <svg aria-hidden="true" viewBox="0 0 320 320" className="absolute inset-0 size-full text-green-400">
-        {Array.from({ length: 12 }, (_, i) => (
-          <ellipse key={i} cx="160" cy="160" rx="155" ry="144"
-            transform={`rotate(${i * 15} 160 160)`}
-            fill="none" stroke="currentColor" strokeOpacity=".35" strokeWidth=".8" />
-        ))}
-        <circle cx="274" cy="63" r="4" fill="currentColor" />
-      </svg>
-      <div className="absolute inset-[5%] overflow-hidden rounded-full">
-        <img
-          src={homePageImage}
-          alt="O‘ktam Qulsoatov"
-          className="size-full origin-top scale-150 object-cover object-[30%_top]"
-        />
-      </div>
-    </div>
-  );
-}
-
 export function Home() {
   return (
     <div lang="uz" className="mx-auto max-w-5xl px-5 pb-16 sm:px-8">
-      <section className="home-intro grid items-center gap-6 py-10 md:grid-cols-[1fr_34%] md:gap-10 md:py-20">
+      <section className="home-intro grid items-center gap-9 py-10 md:grid-cols-[1fr_16rem] md:gap-16 md:py-20">
         <div>
           <h1 className="text-[clamp(2.25rem,5.6vw,3.75rem)] leading-tight font-bold tracking-tight">
             <span className="mb-1 block text-xl font-normal tracking-normal text-neutral-300">Salom, men</span>
@@ -55,7 +33,12 @@ export function Home() {
             </Link>
           </div>
         </div>
-        <Portrait />
+        <img
+          src={homePageImage}
+          alt="O‘ktam Qulsoatov"
+          className="row-start-1 aspect-[4/5] w-52 justify-self-center rounded-3xl object-cover object-[36%_top]
+            ring-2 ring-green-400/60 ring-offset-4 ring-offset-neutral-950 md:col-start-2 md:w-full"
+        />
       </section>
 
       {featured.length > 0 && (
