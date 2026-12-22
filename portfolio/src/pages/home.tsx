@@ -33,12 +33,14 @@ export function Home() {
             </Link>
           </div>
         </div>
-        <img
-          src={homePageImage}
-          alt="O‘ktam Qulsoatov"
-          className="row-start-1 aspect-[4/5] w-52 justify-self-center rounded-3xl object-cover object-[36%_top]
-            ring-2 ring-green-400/60 ring-offset-4 ring-offset-neutral-950 md:col-start-2 md:w-full"
-        />
+        <div className="row-start-1 aspect-square w-52 justify-self-center overflow-hidden rounded-full
+          ring-2 ring-green-400/60 ring-offset-4 ring-offset-neutral-950 md:col-start-2 md:w-full">
+          <img
+            src={homePageImage}
+            alt="O‘ktam Qulsoatov"
+            className="size-full origin-top -translate-y-[6.5%] scale-[2.4] object-cover object-[30%_top]"
+          />
+        </div>
       </section>
 
       {featured.length > 0 && (
