@@ -1,5 +1,5 @@
 import { Link, NavLink } from 'react-router'
-import logo from '../assets/logo.png'
+import { logo } from '../assets'
 
 const links = [
   { name: 'Home', path: '/' },
@@ -29,15 +29,36 @@ export function Navbar() {
         ))}
       </div>
 
-      <select
-        aria-label="Til tanlash"
-        defaultValue="uz"
-        className="col-start-2 row-start-1 cursor-pointer justify-self-end rounded-lg border border-neutral-700 bg-neutral-900 px-3 py-2 text-sm font-medium text-white hover:border-green-500 focus-visible:outline-green-500 md:col-start-3"
-      >
-        <option value="uz">UZ</option>
-        <option value="en" disabled>EN</option>
-        <option value="ru" disabled>RU</option>
-      </select>
+      <div className="group relative col-start-2 row-start-1 justify-self-end md:col-start-3">
+        <svg
+          aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7"
+          className="pointer-events-none absolute left-3.5 top-1/2 size-5 -translate-y-1/2 text-green-400"
+        >
+          <circle cx="12" cy="12" r="9.5" />
+          <ellipse cx="12" cy="12" rx="4" ry="9.5" />
+          <path d="M2.5 12h19" />
+        </svg>
+        <select
+          aria-label="Til tanlash"
+          defaultValue="uz"
+          className="h-11 w-28 cursor-pointer appearance-none rounded-full border border-neutral-700
+            bg-neutral-900 pl-12 pr-8 text-sm font-semibold tracking-wide text-white transition-colors
+            hover:border-green-500/70 hover:bg-green-950/40 focus-visible:outline-2
+            focus-visible:outline-offset-2 focus-visible:outline-green-400 [color-scheme:dark]"
+        >
+          <option value="uz">UZ</option>
+          <option value="en" disabled>EN</option>
+          <option value="ru" disabled>RU</option>
+        </select>
+        <svg
+          aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+          strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"
+          className="pointer-events-none absolute right-3 top-1/2 size-4 -translate-y-1/2 text-neutral-400
+            transition-colors group-hover:text-green-400 group-focus-within:text-green-400"
+        >
+          <path d="m5 8 5 5 5-5" />
+        </svg>
+      </div>
     </nav>
   )
 }
