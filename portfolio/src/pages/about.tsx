@@ -1,11 +1,6 @@
 import { Link } from "react-router";
-import { aboutImage } from "../assets";
-
-const files = import.meta.glob<string>(
-  "../assets/oktam-cv.pdf",
-  { eager: true, query: "?url", import: "default" },
-);
-const cv = files["../assets/oktam-cv.pdf"];
+import { aboutImage, resume } from "../assets";
+import { ButtonArrow } from "../components";
 
 export function About() {
   return (
@@ -29,32 +24,28 @@ export function About() {
             Veb-dasturchi · O‘zbekiston
           </div>
           <p className="mt-6">
-            Salom! Men O‘ktamman. React va TypeScript yordamida telefon va
-            kompyuterda ishlatish qulay bo‘lgan veb-saytlar yarataman.
+            Ishni biznesingiz va mijozlaringizni tushunishdan boshlayman.
+            Siz bilan birga mijozlar xizmat tanlashda nimalarga e’tibor
+            berishini va buyurtma berishdan oldin qanday savollar berishini aniqlaymiz.
           </p>
           <p className="mt-3">
-            Menga dizaynni kodga aylantirish yoqadi. Avval sahifaning asosiy
-            qismlarini chizib olaman, keyin ularni qayta ishlatish mumkin
-            bo‘lgan komponentlarga ajrataman. Shu portfolioni ham shunday qurdim.
+            Saytni shu savollarga javob beradigan qilib tuzaman. Mijoz
+            xizmatlaringizni taqqoslay oladi, ishlaringizdan namunalar ko‘radi
+            va o‘ziga mos taklifni tanlab, sizga bevosita murojaat qiladi.
           </p>
-          <div className="mt-6 flex flex-wrap gap-5 text-sm text-neutral-300 [&_a:hover]:text-green-400">
-            <a href="https://github.com/oktamboy0411">GitHub ↗</a>
-            <a href="https://t.me/OkTaM_bOy_0411">Telegram ↗</a>
-            <a href="https://www.instagram.com/_oktam_qulsoatov_coder_0411_/">Instagram ↗</a>
-          </div>
-          <div className="mt-8 flex flex-wrap items-center gap-5 text-sm font-medium">
-            <Link to="/projects" className="rounded-xl bg-green-500 px-5 py-3 text-black hover:bg-green-400">
-              Loyihalarim →
+          <div className="mt-8 flex flex-wrap gap-3 text-base/5 font-medium
+            [&_a]:inline-flex [&_a]:items-center [&_a]:justify-center [&_a]:gap-2
+            [&_a]:rounded-xl [&_a]:px-4 [&_a]:py-3">
+            <a href={resume} download="Oktam-Qulsoatov-Rezyume.pdf"
+              className="bg-green-500 text-black hover:bg-green-400">
+              Rezyumeni yuklab olish <ButtonArrow down />
+            </a>
+            <Link to="/contact" className="border border-neutral-700 hover:border-green-400 hover:text-green-400">
+              Bog‘lanish <ButtonArrow />
             </Link>
-            {cv ? (
-              <a href={cv} download="Oktam-Qulsoatov-CV.pdf" className="hover:text-green-400">
-                Rezyumeni yuklab olish ↓
-              </a>
-            ) : (
-              <a href="https://t.me/OkTaM_bOy_0411" className="hover:text-green-400">
-                Rezyumeni so‘rash ↗
-              </a>
-            )}
+            <Link to="/projects" className="border border-neutral-700 hover:border-green-400 hover:text-green-400">
+              Loyihalarim <ButtonArrow />
+            </Link>
           </div>
         </div>
 
@@ -150,8 +141,8 @@ export function About() {
 
       <section className="flex flex-wrap items-center justify-between gap-5 rounded-2xl bg-neutral-900 p-6 sm:p-8">
         <h2>Birga loyiha qilamizmi?</h2>
-        <Link to="/contact" className="font-medium text-green-400 hover:text-green-300">
-          Men bilan bog‘lanish →
+        <Link to="/contact" className="inline-flex items-center gap-2 text-base/5 font-medium text-green-400 hover:text-green-300">
+          Men bilan bog‘lanish <ButtonArrow />
         </Link>
       </section>
     </article>

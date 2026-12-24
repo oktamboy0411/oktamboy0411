@@ -1,5 +1,6 @@
 
 import { Link } from "react-router";
+import { ButtonArrow } from "../components";
 import { ProjectCard } from "../components/project-info";
 import { projectsData } from "../data/projects-data";
 
@@ -10,23 +11,6 @@ const featured = projectsData
     project.featured && projectsData.findIndex((item) => item.id === project.id) === index
   )
   .slice(0, 3);
-
-function ButtonArrow() {
-  return (
-    <svg
-      aria-hidden="true"
-      className="size-5 shrink-0"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2.5"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    >
-      <path d="M3 12h18m-7-7 7 7-7 7" />
-    </svg>
-  );
-}
 
 export function Home() {
   return (
@@ -43,7 +27,7 @@ export function Home() {
             qilishingizni, nega aynan sizni tanlash kerakligini va qanday buyurtma
             berishni bir qarashda tushunadi.
           </p>
-          <div className="mt-8 flex flex-wrap gap-3 text-sm font-medium">
+          <div className="mt-8 flex flex-wrap gap-3 text-base/5 font-medium">
             <Link to="/projects" className="inline-flex items-center gap-2 rounded-xl bg-green-500 px-4 py-3 text-black transition-colors hover:bg-green-400 sm:px-5">
               Loyihalarim <ButtonArrow />
             </Link>
@@ -68,7 +52,9 @@ export function Home() {
             <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">
               Tanlangan loyihalar<span className="text-green-500">.</span>
             </h2>
-            <Link to="/projects" className="text-sm text-green-400 hover:underline">Barchasi →</Link>
+            <Link to="/projects" className="inline-flex items-center gap-2 text-base/5 font-medium text-green-400 hover:underline">
+              Barchasi <ButtonArrow />
+            </Link>
           </div>
           {featured.map((project) => (
             <div key={project.id} className="home-project">
