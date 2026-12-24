@@ -24,14 +24,13 @@ export function About() {
             Veb-dasturchi · O‘zbekiston
           </div>
           <p className="mt-6">
-            Ishni biznesingiz va mijozlaringizni tushunishdan boshlayman.
-            Siz bilan birga mijozlar xizmat tanlashda nimalarga e’tibor
-            berishini va buyurtma berishdan oldin qanday savollar berishini aniqlaymiz.
+            Siz ishingiz bilan band bo‘lganingizda ham mijozlar xizmatlaringiz
+            bilan tanishib, buyurtma qoldira oladigan sayt yarataman.
           </p>
           <p className="mt-3">
-            Saytni shu savollarga javob beradigan qilib tuzaman. Mijoz
-            xizmatlaringizni taqqoslay oladi, ishlaringizdan namunalar ko‘radi
-            va o‘ziga mos taklifni tanlab, sizga bevosita murojaat qiladi.
+            Eng yaxshi ishlaringizni, narxlaringizni va mijozlaringiz fikrlarini
+            bir joyga jamlayman. Shunda har safar surat va narxlarni alohida
+            yuborishingizga hojat qolmaydi. Bitta havola kifoya.
           </p>
           <div className="mt-8 flex flex-wrap gap-3 text-base/5 font-medium
             [&_a]:inline-flex [&_a]:items-center [&_a]:justify-center [&_a]:gap-2
