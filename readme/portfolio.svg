@@ -7,5 +7,5 @@
     }
   </style>
   <clipPath id="line"><rect id="reveal" width="244" height="37"/></clipPath>
-  <text clip-path="url(#line)" y="25" font-family="monospace" font-size="21" font-weight="bold" fill="#16a34a" textLength="244" lengthAdjust="spacingAndGlyphs">View my portfolio ↗</text>
+  <text clip-path="url(#line)" y="25" font-family="monospace" font-size="21" font-weight="bold" fill="#3b82f6" textLength="244" lengthAdjust="spacingAndGlyphs">View my portfolio ↗</text>
 </svg>

@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://oktamboy0411.vercel.app/"><img src="./readme/portfolio.svg" alt="View my portfolio ↗" /></a>
+  <a href="https://oktamboy0411.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="./readme/portfolio.svg" alt="View my portfolio ↗" /></a>
 </p>
 
 <p align="center">
