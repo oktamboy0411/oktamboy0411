@@ -11,6 +11,23 @@ const featured = projectsData
   )
   .slice(0, 3);
 
+function ButtonArrow() {
+  return (
+    <svg
+      aria-hidden="true"
+      className="size-5 shrink-0"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2.5"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M3 12h18m-7-7 7 7-7 7" />
+    </svg>
+  );
+}
+
 export function Home() {
   return (
     <div lang="uz" className="mx-auto max-w-5xl px-5 pb-16 sm:px-8">
@@ -22,14 +39,16 @@ export function Home() {
           </h1>
           <p className="home-role mt-3 w-fit font-mono text-lg text-green-400">Veb-dasturchi</p>
           <p className="mt-5 max-w-md text-lg leading-8 text-neutral-400">
-            React va TypeScript yordamida telefon va kompyuterda ishlatish qulay bo‘lgan veb-ilovalar yarataman.
+            Biznesingizga mos veb-sayt yarataman. Saytga kirgan mijoz nimani taklif
+            qilishingizni, nega aynan sizni tanlash kerakligini va qanday buyurtma
+            berishni bir qarashda tushunadi.
           </p>
           <div className="mt-8 flex flex-wrap gap-3 text-sm font-medium">
-            <Link to="/projects" className="rounded-xl bg-green-500 px-5 py-3 text-black transition-colors hover:bg-green-400">
-              Loyihalarim ↗
+            <Link to="/projects" className="inline-flex items-center gap-2 rounded-xl bg-green-500 px-4 py-3 text-black transition-colors hover:bg-green-400 sm:px-5">
+              Loyihalarim <ButtonArrow />
             </Link>
-            <Link to="/contact" className="rounded-xl border border-neutral-700 px-5 py-3 transition-colors hover:border-green-400 hover:text-green-400">
-              Bog‘lanish →
+            <Link to="/contact" className="inline-flex items-center gap-2 rounded-xl border border-neutral-700 px-4 py-3 transition-colors hover:border-green-400 hover:text-green-400 sm:px-5">
+              Bog‘lanish <ButtonArrow />
             </Link>
           </div>
         </div>
