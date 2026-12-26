@@ -62,9 +62,11 @@ export function About() {
         <h2>Texnologiyalar</h2>
         <div className="mt-7 space-y-5">
           {[
-            { title: "Interfeys", tools: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Redux", "Tailwind CSS"] },
-            { title: "Server tomoni", tools: ["Node.js", "C#"] },
-            { title: "Ish vositalari", tools: ["Git", "GitHub", "Figma", "Vite"] },
+            { title: "Dasturlash tillari", tools: ["JavaScript", "TypeScript"] },
+            { title: "Interfeys", tools: ["React", "Next.js", "React Router", "Tailwind CSS"] },
+            { title: "Holat va API", tools: ["Redux Toolkit", "RTK Query", "REST API"] },
+            { title: "Server tomoni", tools: ["Node.js", "Express.js", "NestJS"] },
+            { title: "Ish vositalari", tools: ["Vite", "Git", "GitHub", "Figma", "Oxlint", "Vercel"] },
           ].map(({ title, tools }) => (
             <div key={title} className="grid gap-3 sm:grid-cols-[10rem_1fr] sm:items-baseline">
               <h3 className="text-neutral-400">{title}</h3>
