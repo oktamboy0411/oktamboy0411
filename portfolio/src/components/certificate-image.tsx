@@ -23,7 +23,7 @@ export function CertificateImage({ src, title }: { src: string; title: string })
       <dialog
         ref={dialog}
         aria-label={title}
-        className="fixed inset-0 m-auto max-h-none max-w-none bg-transparent p-0 backdrop:bg-black/85 backdrop:backdrop-blur-sm"
+        className="fixed inset-0 m-auto w-fit max-h-none max-w-none bg-transparent p-0 backdrop:bg-black/85 backdrop:backdrop-blur-sm"
         onClick={(event) => {
           if (event.target === event.currentTarget) event.currentTarget.close();
         }}
@@ -32,11 +32,13 @@ export function CertificateImage({ src, title }: { src: string; title: string })
           type="button"
           aria-label="Yopish"
           onClick={() => dialog.current?.close()}
-          className="mb-2 ml-auto grid size-11 cursor-pointer place-items-center rounded-full bg-neutral-800 text-2xl text-white hover:text-green-400 focus-visible:outline-green-400"
+          className="mb-2 ml-auto grid size-11 cursor-pointer place-items-center rounded-full border border-white/20 bg-neutral-900 text-white hover:text-green-400 focus-visible:outline-green-400 focus-visible:outline-offset-[-3px]"
         >
-          ×
+          <svg aria-hidden="true" viewBox="0 0 24 24" className="size-6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+            <path d="M6 6l12 12M18 6 6 18" />
+          </svg>
         </button>
-        <img src={src} alt={title} loading="lazy" className="max-h-[calc(90dvh-3.25rem)] w-[92vw] max-w-6xl object-contain" />
+        <img src={src} alt={title} loading="lazy" className="block h-auto w-auto max-h-[calc(92dvh-3.25rem)] max-w-[min(92vw,72rem)]" />
       </dialog>
     </>
   );

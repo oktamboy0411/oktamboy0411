@@ -105,7 +105,7 @@ export function About() {
         <section>
           <h2>Diplom va sertifikatlar</h2>
           <ul className="mt-6 space-y-4">
-            {certificates.map(({ title, issuer, year, program, image }) => (
+            {certificates.map(({ title, issuer, year, description, image }) => (
               <li key={title} className="grid items-center gap-4 rounded-2xl border border-neutral-800
                 bg-neutral-900/50 p-4 transition-colors hover:border-green-500/40 focus-within:border-green-500/60
                 sm:grid-cols-[12rem_1fr] sm:gap-7 md:grid-cols-[14rem_1fr] md:p-5">
@@ -117,7 +117,7 @@ export function About() {
                   </time>
                   <h3 className="mt-3 text-xl tracking-tight md:text-2xl">{title}</h3>
                   <div className="mt-2 text-sm font-medium text-neutral-200">{issuer}</div>
-                  {program && <p className="mt-1 text-sm">{program}</p>}
+                  <p className="mt-1 text-sm">{description}</p>
                 </div>
               </li>
             ))}

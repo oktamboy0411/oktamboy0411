@@ -6,21 +6,24 @@ export const certificates = [
     image: diplomaImage,
     issuer: "Termiz davlat universiteti",
     year: 2026,
-    program: "Kompyuter ilmlari va dasturlash texnologiyalari",
+    description:
+      "«Kompyuter ilmlari va dasturlash texnologiyalari» yo‘nalishini tamomlab, bakalavr darajasini oldim.",
   },
   {
-    title: "Fan olimpiadasi ishtirokchisi",
+    title: "Respublika fan olimpiadasi",
     image: olympiadCertificate,
     issuer: "TATU Samarqand filiali",
     year: 2026,
-    program: "Informatika va axborot texnologiyalari · Respublika bosqichi",
+    description:
+      "«Informatika va axborot texnologiyalari» bo‘yicha talabalar olimpiadasining respublika bosqichida qatnashdim.",
   },
   {
     title: "Frontend dasturlash sertifikati",
     image: tenxCertificate,
     issuer: "TenX Academy",
     year: 2024,
-    program: "Front-End Development",
+    description:
+      "«Front-End Development» kursida veb-sahifalar yaratishni o‘rgandim va kursni tamomlaganim uchun sertifikat oldim.",
   },
 ];
 
