@@ -1,0 +1,54 @@
+export const aboutSections = [
+  {
+    heading: "Ish tajribasi",
+    entries: [
+      {
+        id: "tenx-teacher",
+        period: "2024-yil oktabr — 2025-yil fevral",
+        title: "O‘qituvchi · TenX",
+        description:
+          "Mavzularni sodda misollar bilan tushuntirdim va o‘quvchilarga topshiriqlarni mustaqil bajarishni o‘rgatdim.",
+      },
+      {
+        id: "record-mir-developer",
+        period: "2025-yil sentabr — 2026-yil avgust",
+        title: "Dasturchi · Record Mir",
+        description:
+          "5 dan ortiq loyihada qatnashdim va bu loyihalarning asosiy funksiyalarini ishlab chiqdim. Shu jarayonda backend dasturlashni hamda frontend va backendni o‘zaro bog‘lashni o‘rgandim.",
+      },
+      {
+        id: "record-mir-teacher",
+        period: "2026-yil noyabr · 1 oy mobaynida",
+        title: "O‘qituvchi · Record Mir",
+        description:
+          "Amaliy mashg‘ulotlarda o‘quvchilar bilan birga topshiriqlarni tahlil qildim va xatolarni qanday tuzatishni ko‘rsatdim.",
+      },
+    ],
+  },
+  {
+    heading: "Ta’lim",
+    entries: [
+      {
+        id: "school",
+        period: "2011–2022-yillar",
+        title: "O‘rta ta’lim",
+        description:
+          "Umumta’lim maktabini tamomladim.",
+      },
+      {
+        id: "termez-university",
+        period: "2022–2026-yillar",
+        title: "Termiz davlat universiteti",
+        description:
+          "Axborot texnologiyalari fakultetida «Kompyuter ilmlari va dasturlash texnologiyalari» yo‘nalishida tahsil oldim.",
+      },
+      {
+        id: "tenx-frontend",
+        period: "2023–2024-yillar · 1 yil",
+        title: "Frontend dasturlash · TenX",
+        description:
+          "Universitetda o‘qish bilan birga TenX’da frontend dasturlash kursida tahsil oldim.",
+      },
+    ],
+  },
+];

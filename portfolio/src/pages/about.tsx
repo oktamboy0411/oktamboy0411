@@ -1,6 +1,7 @@
 import { Link } from "react-router";
 import { aboutImage, resume } from "../assets";
 import { ButtonArrow } from "../components";
+import { aboutSections } from "../data/about-data";
 
 export function About() {
   return (
@@ -83,62 +84,20 @@ export function About() {
       </section>
 
       <div className="grid gap-10 border-y border-neutral-800 py-10 md:grid-cols-2">
-        <section>
-          <h2>Ish tajribasi</h2>
-          <ol className="mt-6 space-y-6">
-            <li className="border-l-2 border-green-500 pl-5">
-              <span className="text-sm text-green-400">2024-yil oktabr — 2025-yil fevral</span>
-              <h3 className="mt-2 text-lg">O‘qituvchi · TenX</h3>
-              <p className="mt-2">
-                Mavzularni sodda misollar bilan tushuntirdim va o‘quvchilarga
-                topshiriqlarni mustaqil bajarishni o‘rgatdim.
-              </p>
-            </li>
-            <li className="border-l-2 border-green-500 pl-5">
-              <span className="text-sm text-green-400">2025-yil sentabr — 2026-yil avgust</span>
-              <h3 className="mt-2 text-lg">Dasturchi · Record Mir</h3>
-              <p className="mt-2">
-                5 dan ortiq loyihada qatnashdim va bu loyihalarning asosiy
-                funksiyalarini ishlab chiqdim. Shu jarayonda backend dasturlashni
-                hamda frontend va backendni o‘zaro bog‘lashni o‘rgandim.
-              </p>
-            </li>
-            <li className="border-l-2 border-green-500 pl-5">
-              <span className="text-sm text-green-400">2026-yil noyabr · 1 oy mobaynida</span>
-              <h3 className="mt-2 text-lg">O‘qituvchi · Record Mir</h3>
-              <p className="mt-2">
-                Amaliy mashg‘ulotlarda o‘quvchilar bilan birga topshiriqlarni
-                tahlil qildim va xatolarni qanday tuzatishni ko‘rsatdim.
-              </p>
-            </li>
-          </ol>
-        </section>
-        <section>
-          <h2>Ta’lim</h2>
-          <ol className="mt-6 space-y-6">
-            <li className="border-l-2 border-green-500 pl-5">
-              <span className="text-sm text-green-400">2011–2022-yillar</span>
-              <h3 className="mt-2 text-lg">O‘rta ta’lim</h3>
-              <p className="mt-2">Umumta’lim maktabini tamomladim.</p>
-            </li>
-            <li className="border-l-2 border-green-500 pl-5">
-              <span className="text-sm text-green-400">2022–2026-yillar</span>
-              <h3 className="mt-2 text-lg">Termiz davlat universiteti</h3>
-              <p className="mt-2">
-                Axborot texnologiyalari fakultetida «Kompyuter ilmlari va dasturlash texnologiyalari»
-                yo‘nalishida tahsil oldim.
-              </p>
-            </li>
-            <li className="border-l-2 border-green-500 pl-5">
-              <span className="text-sm text-green-400">2023–2024-yillar · 1 yil</span>
-              <h3 className="mt-2 text-lg">Frontend dasturlash · TenX</h3>
-              <p className="mt-2">
-                Universitetda o‘qish bilan birga TenX’da frontend dasturlash
-                kursida tahsil oldim.
-              </p>
-            </li>
-          </ol>
-        </section>
+        {aboutSections.map(({ heading, entries }) => (
+          <section key={heading}>
+            <h2>{heading}</h2>
+            <ol className="mt-6 space-y-6">
+              {entries.map(({ id, period, title, description }) => (
+                <li key={id} className="border-l-2 border-green-500 pl-5">
+                  <span className="text-sm text-green-400">{period}</span>
+                  <h3 className="mt-2 text-lg">{title}</h3>
+                  <p className="mt-2">{description}</p>
+                </li>
+              ))}
+            </ol>
+          </section>
+        ))}
       </div>
 
       <div className="grid gap-8 pt-10 pb-5">
