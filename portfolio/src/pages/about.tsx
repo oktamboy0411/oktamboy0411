@@ -85,14 +85,32 @@ export function About() {
       <div className="grid gap-10 border-y border-neutral-800 py-10 md:grid-cols-2">
         <section>
           <h2>Ish tajribasi</h2>
-          <div className="mt-6 border-l-2 border-green-500 pl-5">
-            <span className="text-sm text-green-400">2026 — hozirgacha</span>
-            <h3 className="mt-2 text-lg">Shaxsiy portfolio</h3>
-            <p className="mt-2">
-              React Router orqali sahifalarni bog‘ladim. Tailwind CSS yordamida
-              sahifalarni turli ekran o‘lchamlariga mosladim.
-            </p>
-          </div>
+          <ol className="mt-6 space-y-6">
+            <li className="border-l-2 border-green-500 pl-5">
+              <span className="text-sm text-green-400">2024-yil oktabr — 2025-yil fevral</span>
+              <h3 className="mt-2 text-lg">O‘qituvchi · TenX</h3>
+              <p className="mt-2">
+                Mavzularni sodda misollar bilan tushuntirdim va o‘quvchilarga
+                topshiriqlarni mustaqil bajarishni o‘rgatdim.
+              </p>
+            </li>
+            <li className="border-l-2 border-green-500 pl-5">
+              <span className="text-sm text-green-400">2025-yil sentabr — 2026-yil avgust</span>
+              <h3 className="mt-2 text-lg">Dasturchi · Record Mir</h3>
+              <p className="mt-2">
+                5 dan ortiq loyihada qatnashdim va bu loyihalarning asosiy
+                funksiyalarini ishlab chiqdim.
+              </p>
+            </li>
+            <li className="border-l-2 border-green-500 pl-5">
+              <span className="text-sm text-green-400">2026-yil noyabr · 1 oy</span>
+              <h3 className="mt-2 text-lg">O‘qituvchi · Record Mir</h3>
+              <p className="mt-2">
+                Amaliy mashg‘ulotlarda o‘quvchilar bilan birga topshiriqlarni
+                tahlil qildim va xatolarni qanday tuzatishni ko‘rsatdim.
+              </p>
+            </li>
+          </ol>
         </section>
         <section>
           <h2>Ta’lim</h2>
