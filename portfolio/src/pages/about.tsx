@@ -173,8 +173,10 @@ export function About() {
       <section className="border-t border-neutral-800 py-10">
         <h2>Qiziqishlarim</h2>
         <p className="mt-4 max-w-2xl">
-          Bo‘sh vaqtimda ochiq kodli loyihalarni o‘rganaman, Figma’da yangi
-          dizaynlarni sinab ko‘raman va sun’iy intellekt haqida o‘qiyman.
+          Bo‘sh vaqtimda Mobile Legends: Bang Bang (MLBB) o‘ynashni yaxshi ko‘raman.
+          O‘yin o‘ynashdan ham ko‘ra meni o‘yin yaratish ko‘proq qiziqtiradi.
+          Hali o‘z o‘yinimni yaratish imkoniga ega bo‘lmadim, lekin bu mening
+          katta orzularimdan biri.
         </p>
       </section>
 
