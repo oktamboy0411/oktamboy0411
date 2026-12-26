@@ -141,10 +141,10 @@ export function About() {
         </section>
       </div>
 
-      <div className="grid gap-10 py-10 md:grid-cols-2">
+      <div className="grid gap-8 pt-10 pb-5">
         <section>
           <h2>Sertifikatlar</h2>
-          <ul className="mt-5 space-y-4">
+          <ul className="mt-5 grid gap-4 md:grid-cols-2 md:gap-10">
             <li>
               <h3>Frontend dasturlash asoslari</h3>
               <p className="text-sm">Namuna · O‘quv markazi, 2025</p>
@@ -155,9 +155,21 @@ export function About() {
             </li>
           </ul>
         </section>
-        <section>
-          <h2>Tillar</h2>
-          <dl className="mt-5 space-y-4 [&_div]:flex [&_div]:justify-between [&_dd]:text-neutral-400">
+        <section className="grid gap-3 border-t border-neutral-800 pt-5 lg:grid-cols-[auto_1fr] lg:items-center lg:gap-8">
+          <h2 className="flex items-center gap-2">
+            <svg aria-hidden="true" viewBox="0 0 24 24" className="size-5 text-green-400"
+              fill="none" stroke="currentColor" strokeWidth="1.6">
+              <circle cx="12" cy="12" r="9.5" />
+              <ellipse cx="12" cy="12" rx="4" ry="9.5" />
+              <path d="M2.5 12h19" />
+            </svg>
+            Tillar
+          </h2>
+          <dl className="grid grid-cols-3 divide-x divide-neutral-800 rounded-xl border border-neutral-800 bg-neutral-900/60 py-3
+            text-center text-sm [&_div]:flex [&_div]:flex-col [&_div]:items-center [&_div]:gap-1
+            md:[&_div]:flex-row md:[&_div]:justify-center md:[&_div]:gap-2
+            [&_dt]:font-medium [&_dd]:text-xs [&_dd]:text-green-400
+            md:[&_dd]:rounded-full md:[&_dd]:bg-green-400/10 md:[&_dd]:px-2 md:[&_dd]:py-1">
             <div><dt>O‘zbek tili</dt><dd>Ona tilim</dd></div>
             <div><dt>Ingliz tili</dt><dd>O‘rta daraja</dd></div>
             <div><dt>Rus tili</dt><dd>Boshlang‘ich daraja</dd></div>
