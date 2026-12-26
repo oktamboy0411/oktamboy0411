@@ -1,4 +1,16 @@
-import { diplomaImage, olympiadCertificate, tenxCertificate } from "../assets";
+import { diplomaImage, hackathonImage, olympiadCertificate, tenxCertificate } from "../assets";
+
+export const achievements = [
+  {
+    title: "National AI Hackathon",
+    description:
+      "Termizda o‘tgan sun’iy intellekt hakatonida jamoamiz bilan ikkinchi o‘rinni egalladik.",
+    image: hackathonImage,
+    imageAlt: "Termizdagi National AI Hackathon’da jamoamiz mukofot bilan",
+    place: "2-o‘rin",
+    prize: "20 000 000 so‘m",
+  },
+];
 
 export const certificates = [
   {

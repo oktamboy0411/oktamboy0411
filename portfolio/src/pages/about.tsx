@@ -2,7 +2,7 @@ import { Link } from "react-router";
 import { aboutImage, resume } from "../assets";
 import { ButtonArrow } from "../components";
 import { CertificateImage } from "../components/certificate-image";
-import { aboutSections, certificates } from "../data/about-data";
+import { aboutSections, achievements, certificates } from "../data/about-data";
 
 export function About() {
   return (
@@ -102,6 +102,31 @@ export function About() {
       </div>
 
       <div className="grid gap-8 pt-10 pb-5">
+        <section>
+          <h2>Yutuqlar</h2>
+          <ul className="mt-6 space-y-4">
+            {achievements.map(({ title, description, image, imageAlt, place, prize }) => (
+              <li key={title} className="grid items-center gap-5 rounded-2xl border border-green-500/25
+                bg-linear-to-br from-green-950/40 to-neutral-900/50 p-4 sm:grid-cols-[42%_1fr] md:gap-8 md:p-5">
+                <CertificateImage src={image} title={imageAlt} />
+                <div>
+                  <span className="inline-flex items-center gap-2 rounded-full bg-green-400/10 px-3 py-1.5 text-sm font-semibold text-green-400">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" className="size-4" fill="none"
+                      stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M6 3h12v6a6 6 0 0 1-12 0V3ZM6 5H2v2a5 5 0 0 0 5 5m11-7h4v2a5 5 0 0 1-5 5m-5 3v6m-5 0h10" />
+                    </svg>
+                    {place}
+                  </span>
+                  <h3 className="mt-3 text-xl tracking-tight md:text-2xl">{title}</h3>
+                  <p className="mt-2">{description}</p>
+                  <p className="mt-4 text-sm">Jamoaviy mukofot</p>
+                  <strong className="text-2xl font-semibold text-green-400 md:text-3xl">{prize}</strong>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </section>
+
         <section>
           <h2>Diplom va sertifikatlar</h2>
           <ul className="mt-6 space-y-4">
