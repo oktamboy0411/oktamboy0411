@@ -1,7 +1,8 @@
 import { Link } from "react-router";
 import { aboutImage, resume } from "../assets";
 import { ButtonArrow } from "../components";
-import { aboutSections } from "../data/about-data";
+import { CertificateImage } from "../components/certificate-image";
+import { aboutSections, certificates } from "../data/about-data";
 
 export function About() {
   return (
@@ -102,16 +103,24 @@ export function About() {
 
       <div className="grid gap-8 pt-10 pb-5">
         <section>
-          <h2>Sertifikatlar</h2>
-          <ul className="mt-5 grid gap-4 md:grid-cols-2 md:gap-10">
-            <li>
-              <h3>Frontend dasturlash asoslari</h3>
-              <p className="text-sm">Namuna · O‘quv markazi, 2025</p>
-            </li>
-            <li>
-              <h3>JavaScript asoslari</h3>
-              <p className="text-sm">Namuna · Onlayn kurs, 2024</p>
-            </li>
+          <h2>Diplom va sertifikatlar</h2>
+          <ul className="mt-6 space-y-4">
+            {certificates.map(({ title, issuer, year, program, image }) => (
+              <li key={title} className="grid items-center gap-4 rounded-2xl border border-neutral-800
+                bg-neutral-900/50 p-4 transition-colors hover:border-green-500/40 focus-within:border-green-500/60
+                sm:grid-cols-[12rem_1fr] sm:gap-7 md:grid-cols-[14rem_1fr] md:p-5">
+                <CertificateImage src={image} title={title} />
+                <div>
+                  <time dateTime={String(year)} className="inline-block rounded-full border border-green-400/20
+                    bg-green-400/10 px-3 py-1 text-xs font-semibold text-green-400">
+                    {year}
+                  </time>
+                  <h3 className="mt-3 text-xl tracking-tight md:text-2xl">{title}</h3>
+                  <div className="mt-2 text-sm font-medium text-neutral-200">{issuer}</div>
+                  {program && <p className="mt-1 text-sm">{program}</p>}
+                </div>
+              </li>
+            ))}
           </ul>
         </section>
         <section className="grid gap-3 border-t border-neutral-800 pt-5 lg:grid-cols-[auto_1fr] lg:items-center lg:gap-8">

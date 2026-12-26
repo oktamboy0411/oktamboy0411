@@ -1,3 +1,29 @@
+import { diplomaImage, olympiadCertificate, tenxCertificate } from "../assets";
+
+export const certificates = [
+  {
+    title: "Bakalavr diplomi",
+    image: diplomaImage,
+    issuer: "Termiz davlat universiteti",
+    year: 2026,
+    program: "Kompyuter ilmlari va dasturlash texnologiyalari",
+  },
+  {
+    title: "Fan olimpiadasi ishtirokchisi",
+    image: olympiadCertificate,
+    issuer: "TATU Samarqand filiali",
+    year: 2026,
+    program: "Informatika va axborot texnologiyalari · Respublika bosqichi",
+  },
+  {
+    title: "Frontend dasturlash sertifikati",
+    image: tenxCertificate,
+    issuer: "TenX Academy",
+    year: 2024,
+    program: "Front-End Development",
+  },
+];
+
 export const aboutSections = [
   {
     heading: "Ish tajribasi",
