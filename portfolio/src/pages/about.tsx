@@ -99,11 +99,12 @@ export function About() {
               <h3 className="mt-2 text-lg">Dasturchi · Record Mir</h3>
               <p className="mt-2">
                 5 dan ortiq loyihada qatnashdim va bu loyihalarning asosiy
-                funksiyalarini ishlab chiqdim.
+                funksiyalarini ishlab chiqdim. Shu jarayonda backend dasturlashni
+                hamda frontend va backendni o‘zaro bog‘lashni o‘rgandim.
               </p>
             </li>
             <li className="border-l-2 border-green-500 pl-5">
-              <span className="text-sm text-green-400">2026-yil noyabr · 1 oy</span>
+              <span className="text-sm text-green-400">2026-yil noyabr · 1 oy mobaynida</span>
               <h3 className="mt-2 text-lg">O‘qituvchi · Record Mir</h3>
               <p className="mt-2">
                 Amaliy mashg‘ulotlarda o‘quvchilar bilan birga topshiriqlarni
@@ -114,15 +115,29 @@ export function About() {
         </section>
         <section>
           <h2>Ta’lim</h2>
-          <div className="mt-6 border-l-2 border-green-500 pl-5">
-            <span className="text-sm text-green-400">Mustaqil ta’lim</span>
-            <h3 className="mt-2 text-lg">Veb-dasturlash</h3>
-            <p className="mt-2">
-              JavaScript va TypeScript’ni amaliy loyihalar orqali o‘rganaman.
-              Hozir React komponentlari va sahifalar orasidagi navigatsiya
-              ustida ishlayapman.
-            </p>
-          </div>
+          <ol className="mt-6 space-y-6">
+            <li className="border-l-2 border-green-500 pl-5">
+              <span className="text-sm text-green-400">2011–2022-yillar</span>
+              <h3 className="mt-2 text-lg">O‘rta ta’lim</h3>
+              <p className="mt-2">Umumta’lim maktabini tamomladim.</p>
+            </li>
+            <li className="border-l-2 border-green-500 pl-5">
+              <span className="text-sm text-green-400">2022–2026-yillar</span>
+              <h3 className="mt-2 text-lg">Termiz davlat universiteti</h3>
+              <p className="mt-2">
+                Axborot texnologiyalari fakultetida «Kompyuter ilmlari va dasturlash texnologiyalari»
+                yo‘nalishida tahsil oldim.
+              </p>
+            </li>
+            <li className="border-l-2 border-green-500 pl-5">
+              <span className="text-sm text-green-400">2023–2024-yillar · 1 yil</span>
+              <h3 className="mt-2 text-lg">Frontend dasturlash · TenX</h3>
+              <p className="mt-2">
+                Universitetda o‘qish bilan birga TenX’da frontend dasturlash
+                kursida tahsil oldim.
+              </p>
+            </li>
+          </ol>
         </section>
       </div>
 
