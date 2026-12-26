@@ -50,7 +50,9 @@ export const achievements = [
   {
     title: "National AI Hackathon",
     description:
-      "Termizda o‘tgan sun’iy intellekt hakatonida jamoamiz bilan ikkinchi o‘rinni egalladik.",
+      "Termizdagi hakatonda jamoamiz bilan aqlli issiqxona loyihasini taqdim etdik. Maqsadimiz namlik va boshqa ko‘rsatkichlarga qarab sug‘orish hamda issiqxonadagi boshqa jarayonlarni avtomatlashtirish edi.",
+    contribution:
+      "Men loyihaning frontend qismini ishlab chiqishda qatnashdim va interfeysni serverga ulash uchun REST API’lar bilan ishladim.",
     image: hackathonImage,
     imageAlt: "Termizdagi National AI Hackathon’da jamoamiz mukofot bilan",
     place: "2-o‘rin",

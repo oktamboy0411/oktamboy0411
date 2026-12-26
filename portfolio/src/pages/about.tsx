@@ -100,7 +100,7 @@ export function About() {
         <section>
           <h2>Yutuqlar</h2>
           <ul className="mt-6 space-y-4">
-            {achievements.map(({ title, description, image, imageAlt, place, prize }) => (
+            {achievements.map(({ title, description, contribution, image, imageAlt, place, prize }) => (
               <li key={title} className="grid items-center gap-5 rounded-2xl border border-green-500/25
                 bg-linear-to-br from-green-950/40 to-neutral-900/50 p-4 sm:grid-cols-[42%_1fr] md:gap-8 md:p-5">
                 <CertificateImage src={image} title={imageAlt} />
@@ -114,6 +114,7 @@ export function About() {
                   </span>
                   <h3 className="mt-3 text-xl tracking-tight md:text-2xl">{title}</h3>
                   <p className="mt-2">{description}</p>
+                  <p className="mt-3">{contribution}</p>
                   <p className="mt-4 text-sm">Jamoaviy mukofot</p>
                   <strong className="text-2xl font-semibold text-green-400 md:text-3xl">{prize}</strong>
                 </div>
