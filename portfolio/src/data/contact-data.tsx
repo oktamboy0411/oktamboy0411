@@ -6,8 +6,8 @@ export const noticeLabel = "Ish takliflariga ochiqman";
 export const contacts = [
   {
     name: "Telegram",
-    address: "@OkTaM_bOy_0411",
-    href: "https://t.me/OkTaM_bOy_0411",
+    address: "@uktamboy0411",
+    href: "https://t.me/uktamboy0411",
     icon: <path d="M22 3 2 11l7 2 3 7 3-4 5 3Z M9 13l8-6-5 7 3 2" />,
   },
   {
