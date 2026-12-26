@@ -2,7 +2,7 @@ import { Link } from "react-router";
 import { aboutImage, resume } from "../assets";
 import { ButtonArrow } from "../components";
 import { CertificateImage } from "../components/certificate-image";
-import { aboutSections, achievements, certificates } from "../data/about-data";
+import { aboutSections, achievements, certificates, technologies } from "../data/about-data";
 
 export function About() {
   return (
@@ -63,19 +63,14 @@ export function About() {
       <section className="mt-14 border-t border-neutral-800 py-10">
         <h2>Texnologiyalar</h2>
         <div className="mt-7 space-y-5">
-          {[
-            { title: "Dasturlash tillari", tools: ["JavaScript", "TypeScript"] },
-            { title: "Interfeys", tools: ["React", "Next.js", "React Router", "Tailwind CSS"] },
-            { title: "Holat va API", tools: ["Redux Toolkit", "RTK Query", "REST API"] },
-            { title: "Server tomoni", tools: ["Node.js", "Express.js", "NestJS"] },
-            { title: "Ish vositalari", tools: ["Vite", "Git", "GitHub", "Figma", "Oxlint", "Vercel"] },
-          ].map(({ title, tools }) => (
+          {technologies.map(({ title, tools }) => (
             <div key={title} className="grid gap-3 sm:grid-cols-[10rem_1fr] sm:items-baseline">
               <h3 className="text-neutral-400">{title}</h3>
               <ul className="flex flex-wrap gap-2">
-                {tools.map((tool) => (
-                  <li key={tool} className="rounded-lg border border-neutral-800 bg-neutral-900 px-3 py-1.5 text-sm">
-                    {tool}
+                {tools.map(({ name, icon, iconClass = "" }) => (
+                  <li key={name} className="flex items-center gap-2 rounded-lg border border-neutral-800 bg-neutral-900 px-3 py-2 text-sm">
+                    <img src={icon} alt="" className={`size-5 shrink-0 object-contain ${iconClass}`} />
+                    {name}
                   </li>
                 ))}
               </ul>

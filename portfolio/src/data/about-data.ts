@@ -1,4 +1,50 @@
-import { diplomaImage, hackathonImage, olympiadCertificate, tenxCertificate } from "../assets";
+import { diplomaImage, hackathonImage, icons, olympiadCertificate, tenxCertificate } from "../assets";
+
+export const technologies = [
+  {
+    title: "Dasturlash tillari",
+    tools: [
+      { name: "JavaScript", icon: icons.javascript },
+      { name: "TypeScript", icon: icons.typescript },
+    ],
+  },
+  {
+    title: "Interfeys",
+    tools: [
+      { name: "React", icon: icons.react },
+      { name: "Next.js", icon: icons.nextjs, iconClass: "invert" },
+      { name: "React Router", icon: icons.reactrouter, iconClass: "rounded bg-white p-0.5" },
+      { name: "Tailwind CSS", icon: icons.tailwindcss },
+    ],
+  },
+  {
+    title: "Holat va API",
+    tools: [
+      { name: "Redux Toolkit", icon: icons.redux, iconClass: "brightness-150" },
+      { name: "RTK Query", icon: icons.redux, iconClass: "brightness-150" },
+      { name: "REST API", icon: icons.rest },
+    ],
+  },
+  {
+    title: "Server tomoni",
+    tools: [
+      { name: "Node.js", icon: icons.nodejs },
+      { name: "Express.js", icon: icons.express, iconClass: "invert" },
+      { name: "NestJS", icon: icons.nestjs },
+    ],
+  },
+  {
+    title: "Ish vositalari",
+    tools: [
+      { name: "Vite", icon: icons.vitejs },
+      { name: "Git", icon: icons.git },
+      { name: "GitHub", icon: icons.github, iconClass: "invert" },
+      { name: "Figma", icon: icons.figma },
+      { name: "Oxlint", icon: icons.oxc, iconClass: "invert" },
+      { name: "Vercel", icon: icons.vercel, iconClass: "invert" },
+    ],
+  },
+];
 
 export const achievements = [
   {
