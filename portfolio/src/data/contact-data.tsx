@@ -18,8 +18,8 @@ export const contacts = [
   },
   {
     name: "Instagram",
-    address: "@_oktam_qulsoatov_coder_0411_",
-    href: "https://www.instagram.com/_oktam_qulsoatov_coder_0411_/",
+    address: "@uktamboy0411",
+    href: "https://www.instagram.com/uktamboy0411/",
     icon: <><rect x="2" y="2" width="20" height="20" rx="6" /><circle cx="12" cy="12" r="4.5" /><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none" /></>,
   },
 ]
